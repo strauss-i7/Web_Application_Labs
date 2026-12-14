@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Profile</title>
+</head>
+
+<body id="top">
+
+    <!-- Header Section -->
+    <header>
+        <h1>Abhushan Paudel</h1>
+        <p>Computer Engineering Student who loves coding, technology and exploring new things.</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="D:\Programing\Web_Application_Programming\Labs\WhatsApp Image 2026-05-06 at 12.55.59 PM.jpeg.jpg"
+                 alt="Photo of Abhushan Paudel"
+                 width="150">
+
+            <p>
+                Hello! My name is Abhushan Paudel. I am a
+                Computer Engineering student at Tribhuvan University.
+                I am interested in technology, programming,
+                artificial intelligence and web development.
+            </p>
+
+            <p>
+                I enjoy learning new programming languages,
+                building projects and improving my technical skills.
+                I also love travelling, trekking and exploring new places.
+            </p>
+
+            <p>
+                Visit
+                <a href="https://developer.mozilla.org/"
+                   target="_blank"
+                   rel="noopener">MDN Web Docs</a>
+                to learn more about web development.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachelor (Computer Engineering)</td>
+                        <td>Tribhuvan University</td>
+                        <td>2024 - Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Your College Name</td>
+                        <td>Your Year</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Your School Name</td>
+                        <td>Your Year</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Interests Section -->
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+
+            <h3>My Hobbies</h3>
+
+            <ul>
+                <li>Programming and building projects</li>
+                <li>Travelling and trekking</li>
+                <li>Listening to music</li>
+                <li>Exploring new technologies</li>
+            </ul>
+
+            <h3>My Goals This Semester</h3>
+
+            <ol>
+                <li>Improve my programming and web development skills.</li>
+                <li>Learn more about Artificial Intelligence and Machine Learning.</li>
+                <li>Complete my academic projects on time.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <!-- Full Name -->
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname"
+                       name="fullname" required>
+
+                <br><br>
+
+                <!-- Email -->
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email" required>
+
+                <br><br>
+
+                <!-- Phone -->
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel" id="phone"
+                       name="phone"
+                       pattern="[0-9]{10}"
+                       minlength="10"
+                       maxlength="10"
+                       required>
+
+                <br><br>
+
+                <!-- Gender -->
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <input type="radio" id="male"
+                           name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female"
+                           name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other"
+                           name="gender" value="Other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <br>
+
+                <!-- Program -->
+                <label for="program">Program:</label>
+
+                <select id="program" name="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="Computer Engineering">
+                        Computer Engineering
+                    </option>
+                    <option value="Software Engineering">
+                        Software Engineering
+                    </option>
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+                </select>
+
+                <br><br>
+
+                <!-- Interests -->
+                <fieldset>
+                    <legend>Interests</legend>
+
+                    <input type="checkbox" id="web"
+                           name="interests" value="Web Development">
+                    <label for="web">Web Development</label>
+
+                    <input type="checkbox" id="ai"
+                           name="interests" value="AI">
+                    <label for="ai">AI</label>
+
+                    <input type="checkbox" id="networks"
+                           name="interests" value="Networks">
+                    <label for="networks">Networks</label>
+                </fieldset>
+
+                <br>
+
+                <!-- Message -->
+                <label for="message">Message:</label>
+                <br>
+
+                <textarea id="message" name="message"
+                          rows="5" cols="40"></textarea>
+
+                <br><br>
+
+                <!-- Submit Button -->
+                <input type="submit" value="Send">
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p> 2026 Abhushan Paudel</p>
+        <a href="#top">Back to top</a>
+    </footer>
+
+</body>
+</html>
